@@ -1,0 +1,26 @@
+# Maven compiled projects
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.nextReleaseBackup
+pom.xml.versionsBackup
+release.properties
+bundle.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+# Application logs
+*.log
+
+# IntelliJ IDEA environment configuration
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+
+# Temporary system files
+.DS_Store
+Thumbs.db
