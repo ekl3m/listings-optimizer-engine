@@ -38,9 +38,9 @@ public final class ListingOffer {
     @Override
     public boolean equals(Object o) {
         if (this == o) return true;
-        if (o == null || getClass() != o.getClass()) return false;
+        if (o == null || this.getClass() != o.getClass()) return false;
         ListingOffer that = (ListingOffer) o;
-        return Objects.equals(id, that.id);
+        return Objects.equals(this.id, that.id);
     }
 
     @Override
